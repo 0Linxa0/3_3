@@ -1,14 +1,23 @@
-// import static org.junit.jupiter.api.Assertions.assertEquals;
-
-// import org.junit.jupiter.api.Test;
+import java.util.Scanner;
 
 public class Main {
   public static void main(String[] args) {
-    System.out.println("Hello world!");
-  }
+    System.out.println("Podaj rozmiar");
+    Scanner sk = new Scanner(System.in);
+    int i = sk.nextInt();
+      for (int t=1;t<=i+1;t++){
+        for(int y=1;y<=t-1;y++){
+          System.out.print("*");
+        }
+        System.out.println();
+      }
 
-  // @Test
-  // void addition() {
-  //     assertEquals(2, 1 + 1);
-  // }
-}
+
+
+
+
+    
+   
+
+    }
+  }
