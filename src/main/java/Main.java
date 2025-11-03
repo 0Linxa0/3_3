@@ -32,15 +32,29 @@ public class Main {
       }
     }
     System.out.println();
-    for (int q = 1; q <= i ; q++) {
-      for (int e = i; e>q; e--) {
+    for (int q = 1; q <= i; q++) {
+      for (int e = i; e > q; e--) {
         System.out.print(" ");
       }
-      for(int u=1;u<=q;u++){
+      for (int u = 1; u <= q; u++) {
         System.out.print("*");
       }
       System.out.println();
     }
 
+    System.out.println();
+    for (int z = 1; z <= i; z++) {
+      for (int o = i; o > z; o--) {
+        System.out.print(" ");
+      }
+      for (int g = 1; g <= z; g++) {
+        if (g == 1 || g == z || z == i) {
+          System.out.print("*");
+        } else {
+          System.out.print(" ");
+        }
+      }
+      System.out.println();
+    }
   }
 }
